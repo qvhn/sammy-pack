@@ -60,9 +60,9 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.13",
-    "@babel/preset-env": "^7.29.14",
-    "@babel/runtime": "^7.29.14",
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/runtime": "^7.29.17",
     "@react-native-community/cli": "20.2.0",
     "@react-native-community/cli-platform-android": "20.2.0",
     "@react-native-community/cli-platform-ios": "20.2.0",
@@ -84,7 +84,7 @@
     "react-test-renderer": "19.3.1",
     "tsx": "^4.23.15",
     "typescript": "^5.8.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.1"
   },
   "engines": {
     "node": "^22.13.0 || ^24.3.0 || >= 26.0.0"
