@@ -56,13 +56,13 @@
     "react-dom": "19.3.1",
     "react-native": "0.88.1",
     "react-native-safe-area-context": "^5.11.1",
-    "react-native-web": "^0.21.4",
+    "react-native-web": "^0.22.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.13",
-    "@babel/preset-env": "^7.29.14",
-    "@babel/runtime": "^7.29.14",
+    "@babel/core": "^7.29.20",
+    "@babel/preset-env": "^7.29.20",
+    "@babel/runtime": "^7.29.20",
     "@react-native-community/cli": "20.2.0",
     "@react-native-community/cli-platform-android": "20.2.0",
     "@react-native-community/cli-platform-ios": "20.2.0",
@@ -82,9 +82,9 @@
     "jest": "^30.5.2",
     "prettier": "2.8.8",
     "react-test-renderer": "19.3.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.8.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.4"
   },
   "engines": {
     "node": "^22.13.0 || ^24.3.0 || >= 26.0.0"
